@@ -1,0 +1,709 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Muhammed Razi - Premium portfolio of a creative digital professional specializing in modern web experiences, strategic growth, and polished digital delivery.">
+    <meta name="keywords"
+        content="Muhammed Razi, DIGITAL MARKETER, Portfolio, kannur, kerala">
+    <meta name="author" content="Muhammed Razi">
+    <meta property="og:title" content="Muhammed Razi | Premium Digital Marketer Portfolio">
+    <meta property="og:description"
+        content="Explore luxury web design, smooth animations, and high-performance frontend engineering.">
+    <meta property="og:type" content="website">
+
+    <title>Muhammed Razi | DIGITAL MARKETER </title>
+de
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="asset/style.css">
+</head>
+
+<body>
+
+    <!-- 0. Loading Screen -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <div class="loader-logo">R<span>.</span></div>
+            <p class="loader-text">Loading Experience...</p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+    <!-- Custom Cursor Glow -->
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- Background Particle Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Sticky Glass Navigation Bar -->
+    <header id="header" class="glass-header">
+        <nav class="container nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-text">Razi</span><span class="logo-dot">.</span><span class="logo-badge">DEV</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link active" id="nav-link-hero">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link" id="nav-link-skills">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link" id="nav-link-projects">Portfolio</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link" id="nav-link-testimonials">Testimonials</a></li>
+                <li class="nav-item"><a href="#faq" class="nav-link" id="nav-link-faq">FAQ</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-primary ripple-btn" id="nav-cta-btn">
+                    <span>Let's Talk</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </a>
+                <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content reveal-fade-up">
+                    <div class="status-badge">
+                        <span class="status-pulse"></span>
+                        <span>Available for New Opportunities</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Muhammed Razi</span>
+                    </h1>
+
+                    <h2 class="hero-subtitle">
+                        I am a <span style="color: #FBD226;"> <b> Digital  Marketing Expert</b></span>
+
+                    <p class="hero-description">
+                        Crafting polished, high-performance digital experiences with modern HTML5, CSS3, and
+                        JavaScript. Dedicated to turning ideas into clear, engaging online presence.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary ripple-btn" id="hero-contact-btn">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Contact Me</span>
+                        </a>
+                        <a href="#about" class="btn btn-outline ripple-btn" id="hero-resume-btn"
+                            download="Muhammed_Razi_Resume.pdf">
+                            <i class="fa-solid fa-download"></i>
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="social-label">Connect with me:</span>
+                        <div class="social-icons">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+                                aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+                                aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+                                aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-fade-up" style="animation-delay: 0.2s;">
+                    <div class="profile-glow-container">
+                        <div class="glow-ring"></div>
+                        <div class="glow-ring outer"></div>
+                        <div class="profile-card float-animation">
+                            <div class="profile-avatar">
+                                <!-- High resolution SVG Avatar / Profile Graphic -->
+                                <svg class="avatar-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#facc15" />
+                                            <stop offset="100%" stop-color="#fde047" />
+                                        </linearGradient>
+                                        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#0a0a0a" />
+                                            <stop offset="100%" stop-color="#000000" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="200" height="200" rx="100" fill="url(#bgGrad)" />
+                                    <circle cx="100" cy="70" r="40" fill="url(#avatarGrad)" />
+                                    <path d="M40,170 C40,120 160,120 160,170 Z" fill="url(#avatarGrad)" />
+                                    <circle cx="100" cy="100" r="92" stroke="rgba(0,229,255,0.5)" stroke-width="4"
+                                        fill="none" />
+                                </svg>
+                            </div>
+                            <div class="profile-floating-badge top-right">
+                                <i class="fa-solid fa-code"></i>
+                                <span>Frontend Dev</span>
+                            </div>
+                            <div class="profile-floating-badge bottom-left">
+                                <i class="fa-solid fa-fire"></i>
+                                <span>1+ Yrs Exp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content-card glass-card reveal-fade-up">
+                        <div class="about-photo-wrapper">
+                            <img src="asset/img/razi.jpeg" alt="Muhammed Razi" class="about-photo">
+                        </div>
+                        <h3 class="card-heading"><i class="fa-solid fa-user-gear"></i> Passionate Digital Marketing Professional</h3>
+                        <p class="about-text">
+                            Hi, I'm <strong>Muhammed Razi</strong>, a creative digital marketer focused on helping brands grow through smart strategy, SEO, content, social media, and conversion-driven campaigns.
+                        </p>
+                        <p class="about-text">
+                            I blend creativity with data to build campaigns that not only look great but also deliver measurable results across search, social, email, and paid media.
+                        </p>
+                        <div class="about-info-list">
+                            <div class="info-item"><span class="info-label">Name:</span> <span
+                                    class="info-value">Muhammed Razi</span></div>
+                            <div class="info-item"><span class="info-label">Role:</span> <span
+                                    class="info-value">Digital Marketer</span></div>
+                            <div class="info-item"><span class="info-label">Focus:</span> <span
+                                    class="info-value">SEO & Growth</span></div>
+                            <div class="info-item"><span class="info-label">Location:</span> <span
+                                    class="info-value">kerala, India / Kannur</span></div>
+                            <div class="info-item"><span class="info-label">Availability:</span> <span
+                                    class="info-value highlight-red">Full-Time / Freelance</span></div>
+                        </div>
+                    </div>
+
+                    <div class="about-highlights-column">
+                        <div class="highlight-card glass-card reveal-fade-up" style="animation-delay: 0.1s;">
+                            <div class="highlight-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="highlight-info">
+                                <h4>Specialization</h4>
+                                <h3>SEO & Growth Marketing</h3>
+                                <p>Creating data-backed campaigns that boost visibility, engagement, and conversions.</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight-card glass-card reveal-fade-up" style="animation-delay: 0.2s;">
+                            <div class="highlight-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="highlight-info">
+                                <h4>Approach</h4>
+                                <h3>Creative + Analytics</h3>
+                                <p>Combining storytelling with performance insights to improve every campaign.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">Digital Marketing Expertise</span>
+                    <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card glass-card reveal-zoom-in" data-percent="95">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-magnifying-glass skill-icon"></i></div>
+                            <h3 class="skill-title">SEO</h3>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 0%;" data-width="95%"></div>
+                        </div>
+                        <p class="skill-desc">On-page SEO, keyword strategy, technical optimization, and search visibility growth.</p>
+                    </div>
+
+                    <div class="skill-card glass-card reveal-zoom-in" data-percent="92">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-share-nodes skill-icon"></i></div>
+                            <h3 class="skill-title">Social Media</h3>
+                            <span class="skill-percentage">92%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 0%;" data-width="92%"></div>
+                        </div>
+                        <p class="skill-desc">Content planning, platform growth, engagement strategy, and audience building.</p>
+                    </div>
+
+                    <div class="skill-card glass-card reveal-zoom-in" data-percent="90">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-pen-nib skill-icon"></i></div>
+                            <h3 class="skill-title">Content Marketing</h3>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 0%;" data-width="90%"></div>
+                        </div>
+                        <p class="skill-desc">Storytelling, blog strategy, funnel content, and brand voice consistency.</p>
+                    </div>
+
+                    <div class="skill-card glass-card reveal-zoom-in" data-percent="88">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-bullhorn skill-icon"></i></div>
+                            <h3 class="skill-title">Paid Ads</h3>
+                            <span class="skill-percentage">88%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 0%;" data-width="88%"></div>
+                        </div>
+                        <p class="skill-desc">Google Ads and Meta Ads campaigns designed for reach, leads, and conversions.</p>
+                    </div>
+
+                    <div class="skill-card glass-card reveal-zoom-in" data-percent="85">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-envelope skill-icon"></i></div>
+                            <h3 class="skill-title">Email Marketing</h3>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 0%;" data-width="85%"></div>
+                        </div>
+                        <p class="skill-desc">Automation flows, lead nurturing, campaign copy, and audience segmentation.</p>
+                    </div>
+
+                    <div class="skill-card glass-card reveal-zoom-in" data-percent="90">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-chart-line skill-icon"></i></div>
+                            <h3 class="skill-title">Analytics</h3>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 0%;" data-width="90%"></div>
+                        </div>
+                        <p class="skill-desc">Performance tracking, reporting, insights, and campaign optimization decisions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Portfolio Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">Featured Portfolio</span>
+                    <h2 class="section-title">My <span class="gradient-text">Portfolio</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal-fade-up">
+                        <div class="project-image">
+                            <img src="asset/img/p1.png" alt="Portfolio project 1" class="project-photo">
+                            <div class="project-overlay">
+                                <div class="overlay-buttons">
+                                    <a href="#contact" class="btn btn-sm btn-primary">Book a Project</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">SEO</span>
+                                <span class="project-tag">Branding</span>
+                                <span class="project-tag">Growth</span>
+                            </div>
+                            <h3 class="project-title">Brand Growth Campaign</h3>
+                            <p class="project-desc">
+                                A full-funnel digital marketing project focused on improving visibility, engagement, and conversion rate through a clear content and SEO strategy.
+                            </p>
+                            <div class="project-footer">
+                                <a href="#contact" class="btn btn-sm btn-primary ripple-btn">
+                                    <span>Let's Discuss</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal-fade-up" style="animation-delay: 0.15s;">
+                        <div class="project-image">
+                            <img src="asset/img/p2.png" alt="Portfolio project 2" class="project-photo project-photo-centered">
+                            <div class="project-overlay">
+                                <div class="overlay-buttons">
+                                    <a href="#contact" class="btn btn-sm btn-primary">Book a Project</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">Social Media</span>
+                                <span class="project-tag">Content</span>
+                                <span class="project-tag">Engagement</span>
+                            </div>
+                            <h3 class="project-title">Social Campaign Launch</h3>
+                            <p class="project-desc">
+                                A social-first strategy built to increase reach, spark conversations, and turn audience attention into loyal community growth.
+                            </p>
+                            <div class="project-footer">
+                                <a href="#contact" class="btn btn-sm btn-primary ripple-btn">
+                                    <span>Let's Discuss</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal-fade-up" style="animation-delay: 0.3s;">
+                        <div class="project-image">
+                            <img src="asset/img/p3.png" alt="Portfolio project 3" class="project-photo">
+                            <div class="project-overlay">
+                                <div class="overlay-buttons">
+                                    <a href="#contact" class="btn btn-sm btn-primary">Book a Project</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">Ads</span>
+                                <span class="project-tag">Analytics</span>
+                                <span class="project-tag">ROI</span>
+                            </div>
+                            <h3 class="project-title">Performance Ad Strategy</h3>
+                            <p class="project-desc">
+                                A performance-led paid campaign built around data tracking, creative testing, and smart budget allocation for stronger ROI.
+                            </p>
+                            <div class="project-footer">
+                                <a href="#contact" class="btn btn-sm btn-primary ripple-btn">
+                                    <span>Let's Discuss</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Statistics Section -->
+        <section id="statistics" class="statistics-section section-padding">
+            <div class="container">
+                <div class="stats-grid">
+                    <!-- Counter 1 -->
+                    <div class="stat-card glass-card reveal-zoom-in">
+                        <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                        <div class="stat-number-wrapper">
+                            <span class="counter" data-target="1">0</span><span class="stat-plus">+</span>
+                        </div>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+
+                    <!-- Counter 2 -->
+                    <div class="stat-card glass-card reveal-zoom-in" style="animation-delay: 0.1s;">
+                        <div class="stat-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="stat-number-wrapper">
+                            <span class="counter" data-target="15">0</span><span class="stat-plus">+</span>
+                        </div>
+                        <p class="stat-label">Projects</p>
+                    </div>
+
+                    <!-- Counter 3 -->
+                    <div class="stat-card glass-card reveal-zoom-in" style="animation-delay: 0.2s;">
+                        <div class="stat-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="stat-number-wrapper">
+                            <span class="counter" data-target="9">0</span><span class="stat-plus">+</span>
+                        </div>
+                        <p class="stat-label">Technologies</p>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. FAQ Section -->
+        <section id="faq" class="faq-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">Common Questions</span>
+                    <h2 class="section-title">Frequently <span class="gradient-text">Asked Questions</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item glass-card reveal-fade-up">
+                        <h3 class="faq-question"><i class="fa-solid fa-circle-question"></i> What services do you offer?</h3>
+                        <p class="faq-answer">I help build clean, efficient frontend experiences with strong structure, performance, and polished presentation.</p>
+                    </div>
+                    <div class="faq-item glass-card reveal-fade-up" style="animation-delay: 0.1s;">
+                        <h3 class="faq-question"><i class="fa-solid fa-circle-question"></i> Do you work with businesses of all sizes?</h3>
+                        <p class="faq-answer">Yes, I support startups, personal brands, and growing companies with creative and data-driven digital marketing solutions.</p>
+                    </div>
+                    <div class="faq-item glass-card reveal-fade-up" style="animation-delay: 0.2s;">
+                        <h3 class="faq-question"><i class="fa-solid fa-circle-question"></i> Can you help improve online visibility?</h3>
+                        <p class="faq-answer">Absolutely. I focus on improving search rankings, campaign performance, audience engagement, and overall digital brand presence.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Testimonials Section -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">Client Endorsements</span>
+                    <h2 class="section-title">Client <span class="gradient-text">Testimonials</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glass-card reveal-fade-up">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="quote">
+                            "Muhammed Razi transformed our portal with an impressive red dark mode theme and
+                            glassmorphism. His attention to CSS detail and smooth animations elevated our brand image
+                            tremendously!"
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <div class="client-details">
+                                <h4 class="client-name">Tech Director</h4>
+                                <span class="client-role">GDigit InfoTech Partner</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glass-card reveal-fade-up" style="animation-delay: 0.2s;">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="quote">
+                            "Working with Razi was an absolute pleasure. He delivered clean vanilla code without any
+                            heavy framework bloat, with fast loading and a polished, visually striking result."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <i class="fa-solid fa-user-astronaut"></i>
+                            </div>
+                            <div class="client-details">
+                                <h4 class="client-name">Digital Strategist</h4>
+                                <span class="client-role">Creative Agency Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-column reveal-fade-up">
+                        <div class="contact-card glass-card">
+                            <h3 class="contact-card-title">Let's talk about your next project</h3>
+                            <p class="contact-card-text">
+                                Feel free to reach out for inquiries, full-time opportunities, or project
+                                collaborations. I am always open to discussing new ideas!
+                            </p>
+
+                            <div class="contact-methods">
+                                <div class="method-item">
+                                    <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                                    <div class="method-details">
+                                        <span class="method-label">Email Me</span>
+                                        <a href="mailto:razi@gmail.com" class="method-value">razi@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="method-item">
+                                    <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                                    <div class="method-details">
+                                        <span class="method-label">Phone Number</span>
+                                        <a href="tel:+919876543210" class="method-value">+91 98765 43210</a>
+                                    </div>
+                                </div>
+
+                                <div class="method-item">
+                                    <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                    <div class="method-details">
+                                        <span class="method-label">Location</span>
+                                        <span class="method-value">Kannur, Kerala, India</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-socials">
+                                <h4>Social Media</h4>
+                                <div class="social-icons">
+                                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                                        class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                                        class="social-icon" aria-label="LinkedIn"><i
+                                            class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                                        class="social-icon" aria-label="Twitter"><i
+                                            class="fa-brands fa-x-twitter"></i></a>
+                                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                                        class="social-icon" aria-label="Instagram"><i
+                                            class="fa-brands fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-column reveal-fade-up" style="animation-delay: 0.2s;">
+                        <form id="contact-form" class="contact-form glass-card" novalidate>
+                            <h3 class="form-title">Send A Message</h3>
+
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="name" name="name" class="glass-input"
+                                        placeholder="Enter your full name" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="email" name="email" class="glass-input"
+                                        placeholder="Enter your email address" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-comment-dots input-icon textarea-icon"></i>
+                                    <textarea id="message" name="message" class="glass-input glass-textarea" rows="5"
+                                        placeholder="Write your message here..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block ripple-btn" id="submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+
+                            <div id="form-toast" class="form-toast"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 12. Footer Section -->
+    <footer id="footer" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-text">Razi</span><span class="logo-dot">.</span><span
+                        class="logo-badge">DEV</span>
+                </a>
+                <p class="footer-tagline">
+                    Crafting premium digital experiences with HTML5, CSS3, and JavaScript.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials-col">
+                <h4 class="footer-heading">Social Media</h4>
+                <div class="social-icons">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+                        aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+                        aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p class="copyright">
+                    Copyright &copy; 2026 <strong>Muhammed Razi</strong>. All Rights Reserved.
+                </p>
+                <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+    <script src="asset/script.js"></script>
+</body>
+
+</html>
